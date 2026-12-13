@@ -1,0 +1,2 @@
+model,test_samples,accuracy,f1_toxic
+bert-base-uncased,1000,0.955,0.7692307692307693
